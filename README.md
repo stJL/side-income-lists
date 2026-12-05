@@ -11,7 +11,7 @@ Most "make money online" lists are full of tedious surveys that waste both your 
 I built this directory based on a simple personal rule: **low friction, zero referral pressure.**
 * **Time vs. Brainpower:** I prefer passive tools or mindless clicks you can do while watching a show, rather than brain-draining tasks like endless survey disqualifications.
 * **Solo-Friendly:** Almost every platform listed here allows you to slowly reach payout entirely on your own, without needing to invite a single person.
-* **Honest Effort Ratings:** Even platforms I personally find tedious are included here if they actually pay—check the **Effort** column (`Passive`, `Low Effort`, `Mindless Grind`, `Brain-Drain`) so you know what you're getting into.
+* **Honest Effort Ratings:** Platforms are rated by their core loop (`Passive`, `Low Effort`, `Mindless Grind`, `Brain-Drain`). Multi-mode platforms like faucets are labeled `Mixed` (e.g., easy daily claims alongside optional grind/surveys)—check the tags to pick the mode you want.
 
 ## Platform Overview
 
@@ -93,10 +93,11 @@ I built this directory based on a simple personal rule: **low friction, zero ref
 
 ### 5. General Tasks & Others
 
-#### PTC & Micro Tasks
+#### Faucets, PTC & Micro Tasks
 | Platform | Sub-category | Effort | Tags | Summary | Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [AdBTC](platforms/adbtc.md) | PTC & Micro Tasks | `Mindless Grind` | `ads` `tasks` `crypto` | View ads and surf tasks for rewards | `[Referral Link]` |
+| [AdBTC](platforms/adbtc.md) | Faucets, PTC & Micro Tasks | `Mindless Grind` | `ads` `tasks` `crypto` | View ads and surf tasks for rewards | `[Referral Link]` |
+| [FaucetCrypto](platforms/faucetcrypto.md) | Faucets, PTC & Micro Tasks | `Mixed` | `faucet` `ptc` `shortlinks` `offerwalls` | Timed faucet claims, PTC ads, and optional offerwalls | `[Referral Link]` |
 
 ---
 
